@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Quà Tri Ân VIP - Nhận Lì Xì Siêu To Khổng Lồ 2026</title>
+    <!-- Tải Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Tải Google Fonts: Inter & JetBrains Mono cho màn hình hacker -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Cấu hình Font chữ mặc định */
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+            user-select: none;
+            -webkit-tap-highlight-color: transparent;
+            transition: transform 0.6s cubic-bezier(0.68, -0.55, 0.265, 1.55), filter 0.3s ease;
+        }
+
+        .font-mono-code {
+            font-family: 'JetBrains Mono', monospace;
+        }
+
+        /* Hiệu ứng rung lắc màn hình cực mạnh */
+        @keyframes screen-shake {
+            0%, 100% { transform: translate(0, 0) rotate(0deg); }
+            10% { transform: translate(-8px, -6px) rotate(-1.5deg); }
+            20% { transform: translate(8px, 4px) rotate(1.5deg); }
+            30% { transform: translate(-10px, 6px) rotate(-1deg); }
+            40% { transform: translate(10px, -4px) rotate(1deg); }
+            50% { transform: translate(-6px, 8px) rotate(-2deg); }
+            60% { transform: translate(6px, -8px) rotate(2deg); }
+            70% { transform: translate(-8px, -4px) rotate(-1deg); }
+            80% { transform: translate(8px, 6px) rotate(1deg); }
+            90% { transform: translate(-4px, -6px) rotate(0deg); }
+        }
+
+        .animate-shake {
+            animation: screen-shake 0.4s infinite;
+        }
+
+        /* Hiệu ứng nhiễu sóng Glitch */
+        @keyframes glitch-skew {
+            0% { transform: skew(0deg); filter: hue-rotate(0deg); }
+            20% { transform: skew(-10deg); filter: hue-rotate(90deg) contrast(150%); }
+            40% { transform: skew(10deg); filter: hue-rotate(180deg); }
+            60% { transform: skew(-5deg); filter: hue-rotate(270deg) invert(10%); }
+            80% { transform: skew(5deg); filter: hue-rotate(360deg); }
+            100% { transform: skew(0deg); filter: hue-rotate(0deg); }
+        }
+
+        .animate-glitch {
+            animation: glitch-skew 0.25s infinite;
+        }
+
+        /* Hiệu ứng đảo ngược màn hình */
+        .upside-down {
+            transform: rotate(180deg) !important;
+        }
+
+        /* Hiệu ứng ánh kim lấp lánh cho nút Nhận Ngay */
+        @keyframes shine {
+            0% { left: -100%; }
+            20% { left: 100%; }
+            100% { left: 100%; }
+        }
+
+        .btn-shine {
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-shine::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 50%;
+            height: 100%;
+            background: linear-gradient(to right, rgba(255,255,255,0) 0%, rgba(255,255,255,0.4) 50%, rgba(255,255,255,0) 100%);
+            transform: skewX(-25deg);
+            animation: shine 2.5s infinite;
+        }
+
+        /* Nút chạy trốn mượt mà */
+        #runawayBtn {
+            transition: all 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        /* Con gián bò ngọ nguậy */
+        .cockroach {
+            position: fixed;
+            z-index: 9998;
+            pointer-events: auto;
+            cursor: pointer;
+            transition: transform 0.1s linear;
+            filter: drop-shadow(0 4px 6px rgba(0,0,0,0.4));
+        }
+
+        @keyframes leg-wiggle {
+            0%, 100% { transform: rotate(-4deg); }
+            50% { transform: rotate(4deg); }
+        }
+        .cockroach-body {
+            animation: leg-wiggle 0.08s infinite;
+        }
+
+        /* Thanh cuộn tùy chỉnh cho Terminal */
+        ::-webkit-scrollbar {
+            width: 6px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a0a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #22c55e;
+            border-radius: 3px;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-rose-50 via-amber-50 to-orange-100 min-h-screen text-slate-800 relative selection:bg-amber-300">
+
+    <!-- Canvas Pháo Giấy (Confetti) nằm trên cùng -->
+    <canvas id="confettiCanvas" class="fixed inset-0 pointer-events-none z-[100]"></canvas>
+
+    <!-- Lớp phủ Màn Hình Vỡ (Cracked Screen SVG Overlay) -->
+    <div id="crackedOverlay" class="fixed inset-0 pointer-events-none z-[90] hidden">
+        <svg class="w-full h-full opacity-90" viewBox="0 0 1000 1000" preserveAspectRatio="none">
+            <g stroke="rgba(255, 255, 255, 0.85)" stroke-width="2.5" fill="none">
+                <!-- Tâm điểm vỡ -->
+                <polygon points="480,450 510,430 530,460 505,490 475,475" fill="rgba(255,255,255,0.25)"/>
+                <!-- Các tia nứt chính -->
+                <polyline points="480,450 320,310 150,120 0,20"/>
+                <polyline points="510,430 620,250 780,90 950,0"/>
+                <polyline points="530,460 750,480 920,530 1000,560"/>
+                <polyline points="505,490 540,700 610,890 650,1000"/>
+                <polyline points="475,475 290,620 110,810 0,940"/>
+                <polyline points="495,440 460,210 430,0"/>
+                <polyline points="520,475 720,690 890,880 1000,980"/>
+                <polyline points="485,465 210,450 0,430"/>
+                <!-- Các đường nối mạng nhện -->
+                <polyline points="320,310 460,210 620,250 750,480 540,700 290,620 210,450 320,310" stroke-width="1.5" opacity="0.7"/>
+                <polyline points="150,120 430,0 780,90 920,530 720,690 610,890 110,810 150,120" stroke-width="1.2" opacity="0.5"/>
+            </g>
+            <!-- Kính phản chiếu -->
+            <polygon points="480,450 320,310 460,210" fill="rgba(255,255,255,0.12)"/>
+            <polygon points="530,460 750,480 720,690 505,490" fill="rgba(200,230,255,0.15)"/>
+        </svg>
+    </div>
+
+    <!-- Thanh điều khiển trên cùng: Nút Âm thanh & Nút Menu Troll bí mật -->
+    <header class="fixed top-0 left-0 right-0 z-50 flex justify-between items-center p-3 sm:p-4 pointer-events-none">
+        <!-- Nút mở Menu Troll bí mật (Ngụy trang thành icon Cài đặt / Phiên bản) -->
+        <button id="secretMenuBtn" title="Bảng điều khiển Troll bí mật" 
+            class="pointer-events-auto flex items-center gap-1.5 bg-white/70 hover:bg-white backdrop-blur-md text-slate-600 hover:text-rose-600 px-3 py-2 rounded-full shadow-sm border border-slate-200/80 text-xs font-semibold transition-all active:scale-95">
+            <span>⚙️</span>
+            <span class="hidden sm:inline">v2.6 VIP</span>
+        </button>
+
+        <!-- Nút Bật/Tắt Âm thanh -->
+        <button id="soundToggleBtn" 
+            class="pointer-events-auto flex items-center gap-2 bg-white/80 hover:bg-white backdrop-blur-md text-slate-700 px-3.5 py-2 rounded-full shadow-sm border border-slate-200/80 text-xs sm:text-sm font-semibold transition-all active:scale-95">
+            <span id="soundIcon">🔊</span>
+            <span id="soundText">Âm thanh: BẬT</span>
+        </button>
+    </header>
+
+    <!-- ===================================================================== -->
+    <!-- MÀN HÌNH 1: GIAO DIỆN MỒI NHỬ (NHẬN QUÀ TRI ÂN / LÌ XÌ SIÊU TO)       -->
+    <!-- ===================================================================== -->
+    <main id="baitScreen" class="min-h-screen flex flex-col items-center justify-center p-4 pt-16 pb-12">
+        <div class="w-full max-w-lg bg-white/95 backdrop-blur-xl rounded-3xl shadow-2xl border border-amber-200/80 p-6 sm:p-8 text-center relative overflow-hidden">
+            
+            <!-- Dải ruy băng góc -->
+            <div class="absolute top-0 right-0 bg-gradient-to-r from-red-600 to-amber-500 text-white text-[10px] sm:text-xs font-bold px-4 py-1 rounded-bl-2xl shadow-md tracking-wider uppercase">
+                Độc Quyền 2026
+            </div>
+
+            <!-- Huy hiệu xác thực uy tín giả -->
+            <div class="inline-flex items-center gap-1.5 bg-emerald-50 text-emerald-700 border border-emerald-200 px-3 py-1 rounded-full text-xs font-bold mb-4">
+                <svg class="w-4 h-4 text-emerald-500" fill="currentColor" viewBox="0 0 20 20">
+                    <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/>
+                </svg>
+                <span>Chương Trình Tri Ân Khách Hàng VIP</span>
+            </div>
+
+            <!-- Biểu tượng Hộp Quà / Bao Lì Xì Lớn -->
+            <div class="my-3 relative inline-block">
+                <div class="w-24 h-24 sm:w-28 sm:h-28 mx-auto bg-gradient-to-tr from-red-600 via-rose-500 to-amber-400 rounded-3xl flex items-center justify-center shadow-xl shadow-rose-500/30 transform hover:rotate-6 transition-transform">
+                    <span class="text-5xl sm:text-6xl animate-bounce">🧧</span>
+                </div>
+                <span class="absolute -bottom-2 -right-2 bg-amber-400 text-red-900 text-xs font-black px-2.5 py-0.5 rounded-full border-2 border-white shadow">
+                    +9.999.000đ
+                </span>
+            </div>
+
+            <!-- Tiêu đề hấp dẫn -->
+            <h1 class="text-2xl sm:text-3xl font-black text-slate-900 mt-3 leading-tight">
+                CHÚC MỪNG BẠN ĐÃ TRÚNG <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-600 to-amber-500">LÌ XÌ SIÊU TO KHỔNG LỒ!</span>
+            </h1>
+
+            <p class="text-slate-600 text-sm sm:text-base mt-3 leading-relaxed">
+                Hệ thống ngẫu nhiên đã chọn thiết bị của bạn để nhận gói quà tặng tiền mặt <strong>10.000.000 VNĐ</strong> cùng đặc quyền nâng cấp tài khoản <strong>VIP Trọn Đời</strong>.
+            </p>
+
+            <!-- Thông tin giả tạo độ tin cậy -->
+            <div class="bg-amber-50/80 border border-amber-200/80 rounded-2xl p-3.5 my-5 text-left space-y-2 text-xs sm:text-sm">
+                <div class="flex justify-between items-center">
+                    <span class="text-slate-500">Mã nhận thưởng:</span>
+                    <span class="font-mono-code font-bold text-slate-800 bg-white px-2 py-0.5 rounded border border-amber-200">#VIP-8888-VN</span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-slate-500">Trạng thái:</span>
+                    <span class="text-emerald-600 font-bold flex items-center gap-1">
+                        <span class="w-2 h-2 rounded-full bg-emerald-500 animate-ping"></span> Sẵn sàng giải ngân
+                    </span>
+                </div>
+                <div class="flex justify-between items-center">
+                    <span class="text-slate-500">Thời gian giữ quà:</span>
+                    <span id="baitTimer" class="font-bold text-rose-600">02:59</span>
+                </div>
+            </div>
+
+            <!-- Nút bấm chính: NHẬN NGAY -->
+            <div class="space-y-3 mt-6">
+                <button id="claimBtn" 
+                    class="btn-shine w-full py-4 px-6 bg-gradient-to-r from-red-600 via-rose-600 to-amber-500 hover:from-red-500 hover:to-amber-400 text-white font-black text-lg sm:text-xl rounded-2xl shadow-xl shadow-rose-500/30 transform active:scale-95 transition-all cursor-pointer">
+                    🎁 NHẬN NGAY BÂY GIỜ
+                </button>
+
+                <!-- Khu vực chứa nút Từ Chối chạy trốn -->
+                <div class="pt-2 h-14 flex items-center justify-center relative">
+                    <button id="runawayBtn" 
+                        class="px-5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-500 font-semibold text-xs sm:text-sm rounded-xl border border-slate-200 shadow-sm cursor-pointer">
+                        Từ chối / Thoát
+                    </button>
+                </div>
+            </div>
+
+            <!-- Footer uy tín giả -->
+            <p class="text-[11px] text-slate-400 mt-4">
+                🔒 Bảo mật 256-bit • Đã có <span id="liveCounter" class="font-bold text-slate-600">14,289</span> người nhận thành công hôm nay
+            </p>
+        </div>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- MÀN HÌNH 2: CHUỖI HIỆU ỨNG TROLL (CẢNH BÁO / HACKER / BSOD)           -->
+    <!-- ===================================================================== -->
+    <section id="prankStage" class="fixed inset-0 z-40 hidden flex-col items-center justify-center overflow-hidden">
+        
+        <!-- Giai đoạn 2A: Cảnh báo Đẹp Trai / Xinh Gái Quá Mức -->
+        <div id="beautyAlert" class="hidden w-full h-full bg-red-600 text-white flex flex-col items-center justify-center p-6 text-center">
+            <div class="bg-yellow-400 text-red-900 font-black px-4 py-1.5 rounded-full text-sm sm:text-base mb-4 animate-bounce uppercase tracking-widest shadow-lg">
+                ⚠️ CẢNH BÁO KHẨN CẤP CẤP ĐỘ 5 ⚠️
+            </div>
+            <div class="text-7xl sm:text-8xl mb-4">🚨😱🚨</div>
+            <h2 class="text-2xl sm:text-5xl font-black uppercase tracking-tight leading-tight max-w-2xl drop-shadow-md">
+                HỆ THỐNG PHÁT HIỆN NGƯỜI ĐẸP TRAI / XINH GÁI QUÁ MỨC CHO PHÉP!
+            </h2>
+            <p class="mt-4 text-base sm:text-xl font-semibold text-red-100 max-w-lg">
+                Camera trước vừa quét được nhan sắc vượt ngưỡng chịu đựng của máy chủ. Đang tiến hành phong tỏa thiết bị...
+            </p>
+        </div>
+
+        <!-- Giai đoạn 2B: Giả lập Hacker / Upload dữ liệu bí mật -->
+        <div id="hackerScreen" class="hidden w-full h-full bg-black text-green-400 font-mono-code p-4 sm:p-8 flex flex-col justify-between">
+            <div>
+                <div class="flex items-center justify-between border-b border-green-500/40 pb-3 mb-4">
+                    <div class="flex items-center gap-2">
+                        <span class="w-3 h-3 rounded-full bg-red-500 animate-ping"></span>
+                        <span class="font-bold text-sm sm:text-base text-red-500">ROOT_ACCESS_GRANTED // TROJAN.EXE</span>
+                    </div>
+                    <span class="text-xs text-green-600">IP: 192.168.1.254</span>
+                </div>
+
+                <!-- Log chạy chữ hacker -->
+                <div id="hackerLogs" class="space-y-1.5 text-xs sm:text-sm h-56 sm:h-72 overflow-y-auto pr-2">
+                    <!-- JS sẽ tự động chèn dòng log ở đây -->
+                </div>
+            </div>
+
+            <!-- Thanh tiến trình tải dữ liệu bí mật lên Facebook -->
+            <div class="bg-zinc-900/90 border border-red-500/60 rounded-2xl p-4 sm:p-6 shadow-2xl">
+                <div class="flex justify-between items-center mb-2">
+                    <span id="uploadStatusText" class="text-red-400 font-bold text-xs sm:text-base animate-pulse">
+                        📤 Đang tải toàn bộ ảnh dìm & tin nhắn mật lên Facebook...
+                    </span>
+                    <span id="hackPercent" class="text-white font-black text-base sm:text-xl">0%</span>
+                </div>
+                <div class="w-full bg-zinc-800 rounded-full h-4 sm:h-5 overflow-hidden p-0.5 border border-zinc-700">
+                    <div id="hackProgressBar" class="bg-gradient-to-r from-green-500 via-yellow-400 to-red-600 h-full rounded-full transition-all duration-100" style="width: 0%"></div>
+                </div>
+                <p class="text-[11px] text-zinc-400 mt-2 text-center">
+                    ⚠️ Vui lòng KHÔNG tắt nguồn hoặc thoát trình duyệt nếu không muốn mất toàn bộ dữ liệu!
+                </p>
+            </div>
+        </div>
+
+        <!-- Giai đoạn 2C: Màn hình xanh chết chóc Windows (BSOD) giả -->
+        <div id="bsodScreen" class="hidden w-full h-full bg-[#0078D7] text-white p-6 sm:p-16 flex flex-col justify-center items-start text-left">
+            <div class="max-w-3xl mx-auto w-full">
+                <div class="text-7xl sm:text-9xl font-light mb-6">:(</div>
+                <h2 class="text-xl sm:text-3xl font-normal leading-snug mb-6">
+                    Thiết bị của bạn đã gặp sự cố vì bấm vào link nhận quà miễn phí và cần phải khởi động lại.
+                </h2>
+                <p class="text-lg sm:text-2xl font-light mb-8">
+                    Hoàn tất thu thập lịch sử duyệt web: <span id="bsodPercent" class="font-bold">0%</span>
+                </p>
+                <div class="flex items-center gap-4">
+                    <!-- Mã QR giả bằng SVG -->
+                    <div class="w-20 h-20 sm:w-24 sm:h-24 bg-white p-1.5 rounded shrink-0">
+                        <svg viewBox="0 0 100 100" class="w-full h-full fill-[#0078D7]">
+                            <rect x="0" y="0" width="30" height="30"/>
+                            <rect x="5" y="5" width="20" height="20" fill="white"/>
+                            <rect x="10" y="10" width="10" height="10"/>
+                            <rect x="70" y="0" width="30" height="30"/>
+                            <rect x="75" y="5" width="20" height="20" fill="white"/>
+                            <rect x="80" y="10" width="10" height="10"/>
+                            <rect x="0" y="70" width="30" height="30"/>
+                            <rect x="5" y="75" width="20" height="20" fill="white"/>
+                            <rect x="10" y="80" width="10" height="10"/>
+                            <rect x="40" y="10" width="10" height="10"/>
+                            <rect x="40" y="40" width="20" height="20"/>
+                            <rect x="70" y="50" width="15" height="15"/>
+                            <rect x="45" y="75" width="25" height="15"/>
+                        </svg>
+                    </div>
+                    <div class="text-xs sm:text-sm space-y-1.5 text-blue-100">
+                        <p>Để biết thêm thông tin về sự cố này, hãy tự trách bản thân vì quá ngây thơ.</p>
+                        <p class="font-mono-code">Mã dừng: CRITICAL_PROCESS_TROLLED_2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- MÀN HÌNH 3: HẠ MÀN - CHÚC MỪNG BẠN ĐÃ BỊ TROLL!                       -->
+    <!-- ===================================================================== -->
+    <section id="revealScreen" class="hidden min-h-screen flex-col items-center justify-center p-4 pt-16 pb-12 relative z-30">
+        <div class="w-full max-w-lg bg-white rounded-3xl shadow-2xl border-2 border-amber-300 p-6 sm:p-8 text-center transform transition-all">
+            
+            <!-- Icon Meme Cười Lăn Lộn -->
+            <div class="w-28 h-28 mx-auto bg-amber-100 rounded-full flex items-center justify-center text-6xl sm:text-7xl shadow-inner mb-4 animate-bounce">
+                🤣
+            </div>
+
+            <div class="inline-block bg-rose-100 text-rose-600 font-black text-xs px-3 py-1 rounded-full uppercase tracking-wider mb-2">
+                Hú hồn chưa?!
+            </div>
+
+            <h1 class="text-3xl sm:text-4xl font-black text-slate-900 leading-tight">
+                CHÚC MỪNG BẠN <br>
+                <span class="text-transparent bg-clip-text bg-gradient-to-r from-rose-600 via-orange-500 to-amber-500">
+                    ĐÃ BỊ TROLL!
+                </span>
+            </h1>
+
+            <p id="revealJokeText" class="text-slate-600 text-sm sm:text-base mt-3 bg-slate-50 p-4 rounded-2xl border border-slate-100 font-medium">
+                "Không có 10 triệu nào ở đây cả! Lần sau thấy quà miễn phí thì bớt tin người lại nha bạn hiền 🤡"
+            </p>
+
+            <!-- Các nút hành động sau khi bị troll -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-6">
+                <button id="copyTrollLinkBtn" 
+                    class="py-3.5 px-4 bg-gradient-to-r from-indigo-600 to-blue-600 hover:from-indigo-500 hover:to-blue-500 text-white font-bold text-sm rounded-2xl shadow-lg shadow-blue-500/25 flex items-center justify-center gap-2 active:scale-95 transition-all cursor-pointer">
+                    <span>🔗</span>
+                    <span>Troll lại đứa khác</span>
+                </button>
+
+                <button id="resetAllBtn" 
+                    class="py-3.5 px-4 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-sm rounded-2xl border border-slate-200 flex items-center justify-center gap-2 active:scale-95 transition-all cursor-pointer">
+                    <span>🔄</span>
+                    <span>Chơi lại từ đầu</span>
+                </button>
+            </div>
+
+            <!-- Nút mở nhanh Menu Troll -->
+            <button id="openTrollMenuFromReveal" 
+                class="mt-4 w-full py-2.5 text-xs font-bold text-amber-600 hover:text-amber-700 bg-amber-50 hover:bg-amber-100 rounded-xl transition-colors cursor-pointer">
+                😈 Mở Kho Vũ Khí Troll Bí Mật (Thử thêm hiệu ứng khác)
+            </button>
+        </div>
+    </section>
+
+    <!-- ===================================================================== -->
+    <!-- MODAL: MENU TROLL BÍ MẬT (CHỌN CÁC HIỆU ỨNG ĐỘC LẠ)                   -->
+    <!-- ===================================================================== -->
+    <div id="secretModal" class="fixed inset-0 z-[80] bg-slate-900/60 backdrop-blur-sm hidden items-center justify-center p-4">
+        <div class="bg-white w-full max-w-md rounded-3xl shadow-2xl border border-slate-200 overflow-hidden animate-[fadeIn_0.2s_ease-out]">
+            <div class="bg-gradient-to-r from-slate-900 to-slate-800 text-white p-5 flex justify-between items-center">
+                <div>
+                    <h3 class="font-black text-lg flex items-center gap-2">
+                        <span>😈</span> BẢNG ĐIỀU KHIỂN TROLL
+                    </h3>
+                    <p class="text-xs text-slate-400">Kích hoạt các hiệu ứng phá hoại vui nhộn</p>
+                </div>
+                <button id="closeModalBtn" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white font-bold">
+                    ✕
+                </button>
+            </div>
+
+            <div class="p-5 space-y-3 max-h-[70vh] overflow-y-auto">
+                <!-- Hiệu ứng 1: Màn hình vỡ -->
+                <button onclick="toggleCrackedScreen()" class="w-full flex items-center justify-between p-3.5 rounded-2xl border border-slate-200 hover:border-rose-400 hover:bg-rose-50/50 transition-all text-left group">
+                    <div class="flex items-center gap-3">
+                        <span class="text-2xl">🔨</span>
+                        <div>
+                            <div class="font-bold text-slate-800 text-sm group-hover:text-rose-600">Màn Hình Vỡ Kính</div>
+                            <div class="text-xs text-slate-500">Giả lập nứt kính cường lực kèm tiếng vỡ</div>
+                        </div>
+                    </div>
+                    <span id="statusCrack" class="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600">TẮT</span>
+                </button>
+
+                <!-- Hiệu ứng 2: Thả gián bò -->
+                <button onclick="spawnCockroaches(6)" class="w-full flex items-center justify-between p-3.5 rounded-2xl border border-slate-200 hover:border-amber-400 hover:bg-amber-50/50 transition-all text-left group">
+                    <div class="flex items-center gap-3">
+                        <span class="text-2xl">🪳</span>
+                        <div>
+                            <div class="font-bold text-slate-800 text-sm group-hover:text-amber-600">Thả Đàn Gián Bò</div>
+                            <div class="text-xs text-slate-500">Thả 6 con gián chạy loạn xạ (bấm vào để đập)</div>
+                        </div>
+                    </div>
+                    <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-amber-100 text-amber-700">+6 Con</span>
+                </button>
+
+                <!-- Hiệu ứng 3: Đảo ngược màn hình -->
+                <button onclick="toggleUpsideDown()" class="w-full flex items-center justify-between p-3.5 rounded-2xl border border-slate-200 hover:border-indigo-400 hover:bg-indigo-50/50 transition-all text-left group">
+                    <div class="flex items-center gap-3">
+                        <span class="text-2xl">🙃</span>
+                        <div>
+                            <div class="font-bold text-slate-800 text-sm group-hover:text-indigo-600">Đảo Ngược Thế Giới</div>
+                            <div class="text-xs text-slate-500">Lộn ngược toàn bộ trang web 180 độ</div>
+                        </div>
+                    </div>
+                    <span id="statusFlip" class="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600">TẮT</span>
+                </button>
+
+                <!-- Hiệu ứng 4: Nút chạy trốn siêu cấp -->
+                <button onclick="triggerRunawayDemo()" class="w-full flex items-center justify-between p-3.5 rounded-2xl border border-slate-200 hover:border-emerald-400 hover:bg-emerald-50/50 transition-all text-left group">
+                    <div class="flex items-center gap-3">
+                        <span class="text-2xl">🏃‍♂️</span>
+                        <div>
+                            <div class="font-bold text-slate-800 text-sm group-hover:text-emerald-600">Test Nút Chạy Trốn</div>
+                            <div class="text-xs text-slate-500">Quay lại màn hình đầu để trêu nút Từ Chối</div>
+                        </div>
+                    </div>
+                    <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-700">Thử ngay</span>
+                </button>
+
+                <!-- Hiệu ứng 5: Giả lập Virus / Hacker ngay lập tức -->
+                <button onclick="startFullPrankSequence()" class="w-full flex items-center justify-between p-3.5 rounded-2xl border border-slate-200 hover:border-red-500 hover:bg-red-50/50 transition-all text-left group">
+                    <div class="flex items-center gap-3">
+                        <span class="text-2xl">☣️</span>
+                        <div>
+                            <div class="font-bold text-slate-800 text-sm group-hover:text-red-600">Kích Hoạt Virus / BSOD</div>
+                            <div class="text-xs text-slate-500">Chạy lại chuỗi cảnh báo Hacker + Màn hình xanh</div>
+                        </div>
+                    </div>
+                    <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-red-100 text-red-600">Bùng nổ</span>
+                </button>
+            </div>
+
+            <div class="p-4 bg-slate-50 border-t border-slate-200 flex justify-between items-center">
+                <button onclick="clearAllEffects()" class="text-xs font-bold text-rose-600 hover:underline">
+                    🧹 Dọn sạch mọi hiệu ứng
+                </button>
+                <button id="doneModalBtn" class="px-4 py-2 bg-slate-800 text-white text-xs font-bold rounded-xl">
+                    Đóng lại
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- HỘP THÔNG BÁO (TOAST MESSAGE) THAY THẾ ALERT()                        -->
+    <!-- ===================================================================== -->
+    <div id="toastBox" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-[110] bg-slate-900/95 text-white px-5 py-3 rounded-2xl shadow-2xl border border-slate-700 text-xs sm:text-sm font-semibold flex items-center gap-2.5 transition-all duration-300 opacity-0 pointer-events-none translate-y-4">
+        <span id="toastIcon">✅</span>
+        <span id="toastMsg">Đã sao chép liên kết troll!</span>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- JAVASCRIPT XỬ LÝ TOÀN BỘ LOGIC & HIỆU ỨNG                             -->
+    <!-- ===================================================================== -->
+    <script>
+        // ==========================================
+        // 1. QUẢN LÝ TRẠNG THÁI & ÂM THANH (WEB AUDIO API)
+        // ==========================================
+        let soundEnabled = true;
+        let audioCtx = null;
+        let isPranking = false;
+        let activeIntervals = [];
+        let activeTimeouts = [];
+
+        // Khởi tạo AudioContext an toàn khi người dùng tương tác
+        function initAudio() {
+            if (!audioCtx) {
+                const AudioContext = window.AudioContext || window.webkitAudioContext;
+                audioCtx = new AudioContext();
+            }
+            if (audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+        }
+
+        // Bộ tổng hợp âm thanh vui nhộn không cần file ngoài
+        const SoundFX = {
+            // Tiếng "bíp" nhảy nhót khi nút chạy trốn
+            boing: () => {
+                if (!soundEnabled) return;
+                initAudio();
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(280, audioCtx.currentTime);
+                osc.frequency.exponentialRampToValueAtTime(650, audioCtx.currentTime + 0.15);
+                gain.gain.setValueAtTime(0.2, audioCtx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.15);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + 0.15);
+            },
+            // Tiếng còi báo động khẩn cấp
+            alarm: () => {
+                if (!soundEnabled) return;
+                initAudio();
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'sawtooth';
+                osc.frequency.setValueAtTime(520, audioCtx.currentTime);
+                osc.frequency.linearRampToValueAtTime(880, audioCtx.currentTime + 0.25);
+                osc.frequency.linearRampToValueAtTime(520, audioCtx.currentTime + 0.5);
+                gain.gain.setValueAtTime(0.18, audioCtx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.5);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + 0.5);
+            },
+            // Tiếng gõ máy tính / hacker
+            typeBeep: () => {
+                if (!soundEnabled) return;
+                initAudio();
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = 'square';
+                osc.frequency.setValueAtTime(800 + Math.random() * 400, audioCtx.currentTime);
+                gain.gain.setValueAtTime(0.05, audioCtx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + 0.05);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + 0.05);
+            },
+            // Tiếng kính vỡ (White noise burst)
+            glassCrack: () => {
+                if (!soundEnabled) return;
+                initAudio();
+                const bufferSize = audioCtx.sampleRate * 0.25;
+                const buffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+                const data = buffer.getChannelData(0);
+                for (let i = 0; i < bufferSize; i++) {
+                    data[i] = Math.random() * 2 - 1;
+                }
+                const noise = audioCtx.createBufferSource();
+                noise.buffer = buffer;
+                const gain = audioCtx.createGain();
+                gain.gain.setValueAtTime(0.35, audioCtx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.01, audioCtx.currentTime + 0.25);
+                noise.connect(gain);
+                gain.connect(audioCtx.destination);
+                noise.start();
+            },
+            // Nhạc Fanfare chiến thắng / Troll thành công
+            tada: () => {
+                if (!soundEnabled) return;
+                initAudio();
+                const notes = [523.25, 659.25, 783.99, 1046.50]; // C5, E5, G5, C6
+                notes.forEach((freq, idx) => {
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    osc.type = 'triangle';
+                    const startTime = audioCtx.currentTime + idx * 0.1;
+                    osc.frequency.setValueAtTime(freq, startTime);
+                    gain.gain.setValueAtTime(0.25, startTime);
+                    gain.gain.exponentialRampToValueAtTime(0.01, startTime + 0.4);
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+                    osc.start(startTime);
+                    osc.stop(startTime + 0.4);
+                });
+            }
+        };
+
+        // Bật/Tắt nút âm thanh
+        const soundToggleBtn = document.getElementById('soundToggleBtn');
+        soundToggleBtn.addEventListener('click', () => {
+            soundEnabled = !soundEnabled;
+            document.getElementById('soundIcon').textContent = soundEnabled ? '🔊' : '🔇';
+            document.getElementById('soundText').textContent = soundEnabled ? 'Âm thanh: BẬT' : 'Âm thanh: TẮT';
+            if (soundEnabled) SoundFX.boing();
+        });
+
+        // Hàm hiển thị Toast thông báo (Không dùng alert)
+        function showToast(msg, icon = '✨') {
+            const toast = document.getElementById('toastBox');
+            document.getElementById('toastMsg').textContent = msg;
+            document.getElementById('toastIcon').textContent = icon;
+            toast.classList.remove('opacity-0', 'translate-y-4');
+            toast.classList.add('opacity-100', 'translate-y-0');
+            setTimeout(() => {
+                toast.classList.add('opacity-0', 'translate-y-4');
+                toast.classList.remove('opacity-100', 'translate-y-0');
+            }, 2800);
+        }
+
+        // ==========================================
+        // 2. HIỆU ỨNG NÚT "TỪ CHỐI" CHẠY TRỐN & CÀ KHỊA
+        // ==========================================
+        const runawayBtn = document.getElementById('runawayBtn');
+        const taunts = [
+            "Ấn nhầm rồi bạn ơi! 😜",
+            "Quà to thế này mà chê à? 🤔",
+            "Đố bắt được em đấy! 🏃‍♂️💨",
+            "Bấm nút đỏ ở trên kìa! 👆",
+            "Tay chậm quá nha! 🐢",
+            "Không thoát được đâu con trai! 😈",
+            "Lì xì 10 củ đấy, nhận đi! 💸",
+            "Cố lên, sắp chạm được rồi... trượt! 😂",
+            "Nút này bị liệt rồi! 🚫"
+        ];
+        let tauntIndex = 0;
+
+        function moveRunawayButton(e) {
+            if (e) e.preventDefault();
+            SoundFX.boing();
+
+            // Đổi câu cà khịa
+            runawayBtn.textContent = taunts[tauntIndex % taunts.length];
+            tauntIndex++;
+
+            // Đổi màu nút cho trêu ngươi
+            runawayBtn.classList.remove('bg-slate-100', 'text-slate-500');
+            runawayBtn.classList.add('bg-amber-100', 'text-amber-800', 'border-amber-300', 'font-bold');
+
+            // Chuyển sang vị trí fixed để bay khắp màn hình
+            runawayBtn.style.position = 'fixed';
+            runawayBtn.style.zIndex = '45';
+
+            const btnWidth = runawayBtn.offsetWidth || 150;
+            const btnHeight = runawayBtn.offsetHeight || 44;
+            const padding = 20;
+
+            const maxX = window.innerWidth - btnWidth - padding;
+            const maxY = window.innerHeight - btnHeight - padding;
+
+            const randomX = Math.max(padding, Math.floor(Math.random() * maxX));
+            const randomY = Math.max(padding + 50, Math.floor(Math.random() * maxY));
+
+            runawayBtn.style.left = `${randomX}px`;
+            runawayBtn.style.top = `${randomY}px`;
+        }
+
+        // Hỗ trợ cả chuột (desktop) và chạm (mobile)
+        runawayBtn.addEventListener('mouseover', moveRunawayButton);
+        runawayBtn.addEventListener('touchstart', moveRunawayButton, { passive: false });
+        runawayBtn.addEventListener('click', moveRunawayButton);
+
+        // Đồng hồ đếm ngược giả ở màn hình đầu tạo cảm giác gấp gáp
+        let baitSeconds = 179;
+        setInterval(() => {
+            if (baitSeconds > 0) baitSeconds--;
+            const m = String(Math.floor(baitSeconds / 60)).padStart(2, '0');
+            const s = String(baitSeconds % 60).padStart(2, '0');
+            const timerEl = document.getElementById('baitTimer');
+            if (timerEl) timerEl.textContent = `${m}:${s}`;
+        }, 1000);
+
+        // ==========================================
+        // 3. CHUỖI HIỆU ỨNG TROLL KHI BẤM "NHẬN NGAY"
+        // ==========================================
+        const claimBtn = document.getElementById('claimBtn');
+        const baitScreen = document.getElementById('baitScreen');
+        const prankStage = document.getElementById('prankStage');
+        const beautyAlert = document.getElementById('beautyAlert');
+        const hackerScreen = document.getElementById('hackerScreen');
+        const bsodScreen = document.getElementById('bsodScreen');
+        const revealScreen = document.getElementById('revealScreen');
+
+        const hackerCommands = [
+            "[SYSTEM] Đang kết nối tới máy chủ FBI & CIA...",
+            "[OK] Đã vượt qua tường lửa thiết bị thành công.",
+            "[SCAN] Đang quét thư mục 'Ảnh riêng tư' & 'Ảnh dìm hàng'...",
+            "[FOUND] Tìm thấy 1,420 bức ảnh chưa chỉnh sửa (không app)!",
+            "[UPLOAD] Đang chuẩn bị đăng công khai lên Facebook cá nhân...",
+            "[SCAN] Đang đọc trộm tin nhắn với Crush...",
+            "[ALERT] Phát hiện lịch sử tìm kiếm lúc 2 giờ sáng!",
+            "[ENCRYPT] Đang mã hóa toàn bộ danh bạ điện thoại...",
+            "[WARNING] Quá tải nhan sắc! CPU đang bốc khói..."
+        ];
+
+        function clearScheduledTasks() {
+            activeIntervals.forEach(clearInterval);
+            activeTimeouts.forEach(clearTimeout);
+            activeIntervals = [];
+            activeTimeouts = [];
+            document.body.classList.remove('animate-shake', 'animate-glitch');
+        }
+
+        function startFullPrankSequence() {
+            closeSecretModal();
+            clearScheduledTasks();
+            isPranking = true;
+            initAudio();
+
+            // Ẩn màn hình đầu & màn hình kết quả, bật sân khấu troll
+            baitScreen.classList.add('hidden');
+            revealScreen.classList.add('hidden');
+            runawayBtn.classList.add('hidden');
+            prankStage.classList.remove('hidden');
+            prankStage.classList.add('flex');
+
+            // --- GIAI ĐOẠN 1: CẢNH BÁO ĐẸP TRAI / XINH GÁI QUÁ MỨC (0s -> 2.5s) ---
+            beautyAlert.classList.remove('hidden');
+            hackerScreen.classList.add('hidden');
+            bsodScreen.classList.add('hidden');
+            document.body.classList.add('animate-shake', 'animate-glitch');
+            SoundFX.alarm();
+
+            const alarmLoop = setInterval(() => SoundFX.alarm(), 600);
+            activeIntervals.push(alarmLoop);
+
+            // --- GIAI ĐOẠN 2: MÀN HÌNH HACKER UPLOAD DỮ LIỆU (2.5s -> 6.5s) ---
+            const t1 = setTimeout(() => {
+                clearInterval(alarmLoop);
+                document.body.classList.remove('animate-glitch');
+                beautyAlert.classList.add('hidden');
+                hackerScreen.classList.remove('hidden');
+
+                const logsContainer = document.getElementById('hackerLogs');
+                logsContainer.innerHTML = '';
+                let logIdx = 0;
+
+                const logInterval = setInterval(() => {
+                    if (logIdx < hackerCommands.length) {
+                        const p = document.createElement('p');
+                        p.className = logIdx % 3 === 0 ? 'text-red-400 font-bold' : 'text-green-400';
+                        p.textContent = `> ${hackerCommands[logIdx]}`;
+                        logsContainer.appendChild(p);
+                        logsContainer.scrollTop = logsContainer.scrollHeight;
+                        SoundFX.typeBeep();
+                        logIdx++;
+                    }
+                }, 380);
+                activeIntervals.push(logInterval);
+
+                // Thanh tiến trình chạy từ 0% -> 100%
+                let progress = 0;
+                const progressBar = document.getElementById('hackProgressBar');
+                const percentText = document.getElementById('hackPercent');
+                const progInterval = setInterval(() => {
+                    progress += Math.floor(Math.random() * 6) + 3;
+                    if (progress > 100) progress = 100;
+                    progressBar.style.width = `${progress}%`;
+                    percentText.textContent = `${progress}%`;
+                }, 120);
+                activeIntervals.push(progInterval);
+
+            }, 2500);
+            activeTimeouts.push(t1);
+
+            // --- GIAI ĐOẠN 3: MÀN HÌNH XANH WINDOWS BSOD GIẢ (6.5s -> 9.2s) ---
+            const t2 = setTimeout(() => {
+                clearScheduledTasks();
+                hackerScreen.classList.add('hidden');
+                bsodScreen.classList.remove('hidden');
+                SoundFX.glassCrack();
+
+                let bsodProg = 0;
+                const bsodText = document.getElementById('bsodPercent');
+                const bsodInterval = setInterval(() => {
+                    bsodProg += 12;
+                    if (bsodProg > 100) bsodProg = 100;
+                    bsodText.textContent = `${bsodProg}%`;
+                }, 220);
+                activeIntervals.push(bsodInterval);
+            }, 6500);
+            activeTimeouts.push(t2);
+
+            // --- GIAI ĐOẠN 4: HẠ MÀN - NỔ PHÁO GIẤY & CHÚC MỪNG BỊ TROLL (9.2s) ---
+            const t3 = setTimeout(() => {
+                clearScheduledTasks();
+                prankStage.classList.add('hidden');
+                prankStage.classList.remove('flex');
+                bsodScreen.classList.add('hidden');
+
+                revealScreen.classList.remove('hidden');
+                revealScreen.classList.add('flex');
+                isPranking = false;
+
+                // Đổi câu troll ngẫu nhiên cho vui
+                const jokes = [
+                    "Không có 10 triệu nào ở đây cả! Lần sau thấy quà miễn phí thì bớt tin người lại nha bạn hiền 🤡",
+                    "Tim đập chân run chưa? Chúc bạn một ngày vui vẻ và tỉnh táo hơn trước mấy đường link lạ nhé! 😂",
+                    "Ảnh dìm của bạn vẫn an toàn... nhưng độ ngây thơ của bạn thì đã bị ghi nhận! 🤣"
+                ];
+                document.getElementById('revealJokeText').textContent = `"${jokes[Math.floor(Math.random() * jokes.length)]}"`;
+
+                SoundFX.tada();
+                launchConfetti();
+            }, 9200);
+            activeTimeouts.push(t3);
+        }
+
+        claimBtn.addEventListener('click', startFullPrankSequence);
+
+        // ==========================================
+        // 4. HIỆU ỨNG PHÁO GIẤY RỰC RỠ (CONFETTI CANVAS)
+        // ==========================================
+        const confettiCanvas = document.getElementById('confettiCanvas');
+        const ctx = confettiCanvas.getContext('2d');
+        let confettiParticles = [];
+        let confettiAnimId = null;
+
+        function resizeCanvas() {
+            confettiCanvas.width = window.innerWidth;
+            confettiCanvas.height = window.innerHeight;
+        }
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+
+        function launchConfetti() {
+            confettiParticles = [];
+            const colors = ['#f43f5e', '#f59e0b', '#10b981', '#3b82f6', '#8b5cf6', '#ec4899'];
+            for (let i = 0; i < 160; i++) {
+                confettiParticles.push({
+                    x: window.innerWidth / 2,
+                    y: window.innerHeight / 2,
+                    vx: (Math.random() - 0.5) * 22,
+                    vy: (Math.random() - 0.7) * 22,
+                    size: Math.random() * 9 + 5,
+                    color: colors[Math.floor(Math.random() * colors.length)],
+                    rotation: Math.random() * 360,
+                    rotSpeed: (Math.random() - 0.5) * 12,
+                    gravity: 0.45
+                });
+            }
+            if (confettiAnimId) cancelAnimationFrame(confettiAnimId);
+            animateConfetti();
+        }
+
+        function animateConfetti() {
+            ctx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+            let activeCount = 0;
+
+            confettiParticles.forEach(p => {
+                p.x += p.vx;
+                p.y += p.vy;
+                p.vy += p.gravity;
+                p.vx *= 0.98;
+                p.rotation += p.rotSpeed;
+
+                if (p.y < confettiCanvas.height + 30) {
+                    activeCount++;
+                    ctx.save();
+                    ctx.translate(p.x, p.y);
+                    ctx.rotate((p.rotation * Math.PI) / 180);
+                    ctx.fillStyle = p.color;
+                    ctx.fillRect(-p.size / 2, -p.size / 2, p.size, p.size * 0.6);
+                    ctx.restore();
+                }
+            });
+
+            if (activeCount > 0) {
+                confettiAnimId = requestAnimationFrame(animateConfetti);
+            } else {
+                ctx.clearRect(0, 0, confettiCanvas.width, confettiCanvas.height);
+            }
+        }
+
+        // ==========================================
+        // 5. CHẾ ĐỘ "MENU TROLL" BÍ MẬT & CÁC HIỆU ỨNG ĐỘC LẠ
+        // ==========================================
+        const secretModal = document.getElementById('secretModal');
+        const secretMenuBtn = document.getElementById('secretMenuBtn');
+        const closeModalBtn = document.getElementById('closeModalBtn');
+        const doneModalBtn = document.getElementById('doneModalBtn');
+        const openTrollMenuFromReveal = document.getElementById('openTrollMenuFromReveal');
+
+        function openSecretModal() {
+            secretModal.classList.remove('hidden');
+            secretModal.classList.add('flex');
+        }
+        function closeSecretModal() {
+            secretModal.classList.add('hidden');
+            secretModal.classList.remove('flex');
+        }
+
+        secretMenuBtn.addEventListener('click', openSecretModal);
+        openTrollMenuFromReveal.addEventListener('click', openSecretModal);
+        closeModalBtn.addEventListener('click', closeSecretModal);
+        doneModalBtn.addEventListener('click', closeSecretModal);
+
+        // Hiệu ứng A: Màn hình vỡ kính
+        let isCracked = false;
+        function toggleCrackedScreen() {
+            isCracked = !isCracked;
+            const overlay = document.getElementById('crackedOverlay');
+            const badge = document.getElementById('statusCrack');
+            if (isCracked) {
+                overlay.classList.remove('hidden');
+                badge.textContent = 'ĐANG BẬT';
+                badge.className = 'text-xs font-bold px-2.5 py-1 rounded-full bg-rose-600 text-white';
+                SoundFX.glassCrack();
+                showToast('Choang! Màn hình đã vỡ nát 💥', '🔨');
+            } else {
+                overlay.classList.add('hidden');
+                badge.textContent = 'TẮT';
+                badge.className = 'text-xs font-bold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600';
+            }
+        }
+
+        // Hiệu ứng B: Đảo ngược màn hình
+        let isFlipped = false;
+        function toggleUpsideDown() {
+            isFlipped = !isFlipped;
+            const badge = document.getElementById('statusFlip');
+            if (isFlipped) {
+                document.body.classList.add('upside-down');
+                badge.textContent = 'ĐANG BẬT';
+                badge.className = 'text-xs font-bold px-2.5 py-1 rounded-full bg-indigo-600 text-white';
+                SoundFX.boing();
+                showToast('Chúc bạn đọc chữ lộn ngược vui vẻ! 🙃', '🔄');
+            } else {
+                document.body.classList.remove('upside-down');
+                badge.textContent = 'TẮT';
+                badge.className = 'text-xs font-bold px-2.5 py-1 rounded-full bg-slate-100 text-slate-600';
+            }
+        }
+
+        // Hiệu ứng C: Thả đàn gián bò ngọ nguậy trên màn hình
+        let cockroachIntervals = [];
+        function spawnCockroaches(count = 5) {
+            closeSecretModal();
+            SoundFX.boing();
+            showToast(`Đã thả ${count} con gián! Bấm vào chúng để đập 👞`, '🪳');
+
+            for (let i = 0; i < count; i++) {
+                const bug = document.createElement('div');
+                bug.className = 'cockroach';
+                // SVG con gián chân thực & hài hước
+                bug.innerHTML = `
+                    <svg class="cockroach-body w-12 h-12 sm:w-14 sm:h-14" viewBox="0 0 64 64">
+                        <!-- Râu gián -->
+                        <path d="M28 14 Q20 2 12 4" stroke="#3e1f0d" stroke-width="2" fill="none"/>
+                        <path d="M36 14 Q44 2 52 4" stroke="#3e1f0d" stroke-width="2" fill="none"/>
+                        <!-- Chân gián -->
+                        <path d="M22 24 L10 18 M20 32 L8 32 M22 40 L10 48" stroke="#3e1f0d" stroke-width="2.5" stroke-linecap="round"/>
+                        <path d="M42 24 L54 18 M44 32 L56 32 M42 40 L54 48" stroke="#3e1f0d" stroke-width="2.5" stroke-linecap="round"/>
+                        <!-- Thân gián -->
+                        <ellipse cx="32" cy="34" rx="11" ry="18" fill="#5c2c16"/>
+                        <ellipse cx="32" cy="35" rx="8" ry="14" fill="#78391d"/>
+                        <!-- Đầu gián -->
+                        <circle cx="32" cy="16" r="6" fill="#3e1f0d"/>
+                    </svg>
+                `;
+
+                let x = Math.random() * (window.innerWidth - 60);
+                let y = Math.random() * (window.innerHeight - 60);
+                let angle = Math.random() * Math.PI * 2;
+                const speed = 2.5 + Math.random() * 2.5;
+
+                bug.style.left = `${x}px`;
+                bug.style.top = `${y}px`;
+                document.body.appendChild(bug);
+
+                // Đập gián khi click/chạm vào
+                bug.addEventListener('click', (e) => {
+                    e.stopPropagation();
+                    SoundFX.glassCrack();
+                    bug.innerHTML = '<span class="text-3xl">💥</span>';
+                    clearInterval(moveTimer);
+                    setTimeout(() => bug.remove(), 400);
+                });
+
+                const moveTimer = setInterval(() => {
+                    if (!document.body.contains(bug)) {
+                        clearInterval(moveTimer);
+                        return;
+                    }
+                    // Đổi hướng ngẫu nhiên nhẹ
+                    angle += (Math.random() - 0.5) * 0.4;
+                    x += Math.cos(angle) * speed;
+                    y += Math.sin(angle) * speed;
+
+                    // Dội lại khi chạm mép màn hình
+                    if (x < 0 || x > window.innerWidth - 50) angle = Math.PI - angle;
+                    if (y < 0 || y > window.innerHeight - 50) angle = -angle;
+
+                    const deg = (angle * 180) / Math.PI + 90;
+                    bug.style.left = `${x}px`;
+                    bug.style.top = `${y}px`;
+                    bug.style.transform = `rotate(${deg}deg)`;
+                }, 30);
+
+                cockroachIntervals.push(moveTimer);
+            }
+        }
+
+        // Quay lại test nút chạy trốn
+        function triggerRunawayDemo() {
+            closeSecretModal();
+            resetToInitialState();
+            showToast('Thử bấm nút "Từ chối / Thoát" xem nào! 😜', '🏃‍♂️');
+        }
+
+        // Dọn sạch mọi hiệu ứng phụ
+        function clearAllEffects() {
+            if (isCracked) toggleCrackedScreen();
+            if (isFlipped) toggleUpsideDown();
+            document.querySelectorAll('.cockroach').forEach(el => el.remove());
+            cockroachIntervals.forEach(clearInterval);
+            cockroachIntervals = [];
+            showToast('Đã dọn dẹp sạch sẽ màn hình!', '🧹');
+        }
+
+        // ==========================================
+        // 6. CHIA SẺ LINK TROLL & RESET TRANG
+        // ==========================================
+        document.getElementById('copyTrollLinkBtn').addEventListener('click', () => {
+            const url = window.location.href;
+            // Sử dụng phương pháp tương thích iFrame theo quy chuẩn
+            const tempInput = document.createElement('input');
+            tempInput.value = url;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            SoundFX.boing();
+            showToast('Đã copy link! Gửi ngay cho đứa bạn thân đi 😈', '🔗');
+        });
+
+        function resetToInitialState() {
+            clearScheduledTasks();
+            prankStage.classList.add('hidden');
+            prankStage.classList.remove('flex');
+            revealScreen.classList.add('hidden');
+            revealScreen.classList.remove('flex');
+
+            baitScreen.classList.remove('hidden');
+            runawayBtn.classList.remove('hidden');
+            runawayBtn.style.position = 'static';
+            runawayBtn.textContent = 'Từ chối / Thoát';
+            runawayBtn.className = 'px-5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-500 font-semibold text-xs sm:text-sm rounded-xl border border-slate-200 shadow-sm cursor-pointer';
+        }
+
+        document.getElementById('resetAllBtn').addEventListener('click', () => {
+            clearAllEffects();
+            resetToInitialState();
+        });
+    </script>
+</body>
+</html>
